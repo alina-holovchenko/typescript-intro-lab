@@ -13,3 +13,22 @@ const getAvailabilityMessage = (isAvailable: boolean): string => {
 console.log(getBookInfo(title, author));
 console.log(getAvailabilityMessage(true));
 console.log(getAvailabilityMessage(false));
+
+
+type Book = {
+    title: string;
+    author: string;
+    isAvailable: boolean;
+}
+
+const book: Book = {
+    title: "Murder on the Orient Express",
+    author: "Agatha Christie",
+    isAvailable: true
+}
+
+function bookInfo(book: Book): string {
+    return `${book.title} — ${book.author}`;
+}
+
+console.log(bookInfo(book))
